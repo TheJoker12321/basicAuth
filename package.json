@@ -1,0 +1,27 @@
+{
+  "name": "basicauth",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000b\u0000a\u0000s\u0000i\u0000c\u0000A\u0000u\u0000t\u0000h\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheJoker12321/basicAuth.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/TheJoker12321/basicAuth/issues"
+  },
+  "homepage": "https://github.com/TheJoker12321/basicAuth#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongodb": "^7.0.0"
+  }
+}
